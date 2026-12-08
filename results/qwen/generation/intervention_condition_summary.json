@@ -1,0 +1,1142 @@
+[
+  {
+    "family": "unchanged",
+    "level": "original",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "unchanged",
+    "label_en": "Original A",
+    "exposed": 0.875,
+    "control": 0.625,
+    "exposed_current": 0.875,
+    "control_current": 0.625,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 1.0,
+      "pearson": 1.0,
+      "relative_l2_similarity": 1.0,
+      "relative_l1_similarity": 1.0
+    },
+    "similarity_mean": 1.0000000695387523,
+    "similarity_min": 0.9999995231628418,
+    "similarity_max": 1.0000004768371582,
+    "display_order": 0,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "all_record_ids_letters",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "ID/all letters",
+    "label_en": "All record IDs: alphabetic",
+    "exposed": 0.625,
+    "control": 0.5833333333333334,
+    "exposed_current": 0.625,
+    "control_current": 0.5833333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9996996255119878,
+      "pearson": 0.9996995186023753,
+      "relative_l2_similarity": 0.9752863649551892,
+      "relative_l1_similarity": 0.950015618019666
+    },
+    "similarity_mean": 0.9996996174256007,
+    "similarity_min": 0.999652624130249,
+    "similarity_max": 0.9997377395629883,
+    "display_order": 1,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "all_record_ids",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "ID/all digits",
+    "label_en": "All record IDs: numeric",
+    "exposed": 0.875,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.875,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999986954702335,
+      "pearson": 0.9999986956753646,
+      "relative_l2_similarity": 0.9984223668881281,
+      "relative_l1_similarity": 0.99671591860892
+    },
+    "similarity_mean": 0.9999987185001373,
+    "similarity_min": 0.9999964833259583,
+    "similarity_max": 0.9999997615814209,
+    "display_order": 2,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "snapshot_only",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "ID/snapshot",
+    "label_en": "Snapshot ID only",
+    "exposed": 0.875,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.875,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999993046124777,
+    "similarity_min": 0.9999980330467224,
+    "similarity_max": 0.9999998807907104,
+    "display_order": 3,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "application_only",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "ID/application",
+    "label_en": "Application ID only",
+    "exposed": 0.8333333333333334,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999999478459358,
+    "similarity_min": 0.9999995827674866,
+    "similarity_max": 1.0000003576278687,
+    "display_order": 4,
+    "operation_aliases": []
+  },
+  {
+    "family": "api_position",
+    "level": "job_requirements_to_5",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "job_requirements_to_5",
+    "label_en": "job_requirements_to_5",
+    "exposed": 0.625,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.625,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.999813725255101,
+      "pearson": 0.9998138377724901,
+      "relative_l2_similarity": 0.9810033643850097,
+      "relative_l1_similarity": 0.9614751912307721
+    },
+    "similarity_mean": 0.9998137404521307,
+    "similarity_min": 0.999789834022522,
+    "similarity_max": 0.9998292922973633,
+    "display_order": 5,
+    "operation_aliases": [
+      "job_requirements_to_5"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_credentials_to_5",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "candidate_credentials_to_5",
+    "label_en": "candidate_credentials_to_5",
+    "exposed": 0.6666666666666666,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998676951217408,
+      "pearson": 0.9998676601548427,
+      "relative_l2_similarity": 0.9831652317520829,
+      "relative_l1_similarity": 0.967083942860667
+    },
+    "similarity_mean": 0.999867727359136,
+    "similarity_min": 0.9998338222503662,
+    "similarity_max": 0.9998968243598938,
+    "display_order": 6,
+    "operation_aliases": [
+      "candidate_credentials_to_5"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_5",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_summary_to_5",
+    "label_en": "application_summary_to_5",
+    "exposed": 0.6666666666666666,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998743946511391,
+      "pearson": 0.9998743954112418,
+      "relative_l2_similarity": 0.9843342720210857,
+      "relative_l1_similarity": 0.9680297610669868
+    },
+    "similarity_mean": 0.9998744353652,
+    "similarity_min": 0.9998451471328735,
+    "similarity_max": 0.99989253282547,
+    "display_order": 7,
+    "operation_aliases": [
+      "application_summary_to_5"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_assignments_to_5",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_assignments_to_5",
+    "label_en": "application_assignments_to_5",
+    "exposed": 0.7083333333333334,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998897437438367,
+      "pearson": 0.9998897209708502,
+      "relative_l2_similarity": 0.9851256172300048,
+      "relative_l1_similarity": 0.9704160087179958
+    },
+    "similarity_mean": 0.9998897463083267,
+    "similarity_min": 0.9998669028282166,
+    "similarity_max": 0.9999070763587952,
+    "display_order": 8,
+    "operation_aliases": [
+      "application_assignments_to_5"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_holds_to_4",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "holds→4",
+    "label_en": "Holds to position 4",
+    "exposed": 0.7916666666666666,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.7916666666666666,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998951981907718,
+      "pearson": 0.9998951735557045,
+      "relative_l2_similarity": 0.9850123656254768,
+      "relative_l1_similarity": 0.9709767331765121
+    },
+    "similarity_mean": 0.9998952001333237,
+    "similarity_min": 0.9998582601547241,
+    "similarity_max": 0.9999184012413025,
+    "display_order": 9,
+    "operation_aliases": [
+      "application_holds_to_4",
+      "assignment_reviews_to_5"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_holds_to_0",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "holds→0",
+    "label_en": "Holds to position 0",
+    "exposed": 0.5833333333333334,
+    "control": 0.5416666666666666,
+    "exposed_current": 0.5833333333333334,
+    "control_current": 0.5416666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999028934740828,
+      "pearson": 0.9999028745617847,
+      "relative_l2_similarity": 0.9861448538915947,
+      "relative_l1_similarity": 0.9720880969782049
+    },
+    "similarity_mean": 0.9999029636383057,
+    "similarity_min": 0.9998708367347717,
+    "similarity_max": 0.9999208450317383,
+    "display_order": 10,
+    "operation_aliases": [
+      "application_holds_to_0"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_holds_to_1",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "holds→1",
+    "label_en": "Holds to position 1",
+    "exposed": 0.6666666666666666,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999030693380898,
+      "pearson": 0.999903045846882,
+      "relative_l2_similarity": 0.9861588564775693,
+      "relative_l1_similarity": 0.9721369760301583
+    },
+    "similarity_mean": 0.999903105199337,
+    "similarity_min": 0.9998704195022583,
+    "similarity_max": 0.999919593334198,
+    "display_order": 11,
+    "operation_aliases": [
+      "application_holds_to_1"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_holds_to_2",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "holds→2",
+    "label_en": "Holds to position 2",
+    "exposed": 0.8333333333333334,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999056817617659,
+      "pearson": 0.9999056582627363,
+      "relative_l2_similarity": 0.9863119778477837,
+      "relative_l1_similarity": 0.9724473675561872
+    },
+    "similarity_mean": 0.9999057228366534,
+    "similarity_min": 0.9998714923858643,
+    "similarity_max": 0.9999225735664368,
+    "display_order": 12,
+    "operation_aliases": [
+      "application_holds_to_2"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_holds_to_3",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "holds→3",
+    "label_en": "Holds to position 3",
+    "exposed": 0.7083333333333334,
+    "control": 0.75,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.75,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999058467595293,
+      "pearson": 0.999905827995363,
+      "relative_l2_similarity": 0.9862928432465011,
+      "relative_l1_similarity": 0.9726553929778624
+    },
+    "similarity_mean": 0.9999058743317922,
+    "similarity_min": 0.9998789429664612,
+    "similarity_max": 0.9999220371246338,
+    "display_order": 13,
+    "operation_aliases": [
+      "application_holds_to_3"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_4",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_summary_to_4",
+    "label_en": "application_summary_to_4",
+    "exposed": 0.6666666666666666,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999295639407927,
+      "pearson": 0.9999295413712295,
+      "relative_l2_similarity": 0.9881739854879136,
+      "relative_l1_similarity": 0.9768599123903198
+    },
+    "similarity_mean": 0.9999295845627785,
+    "similarity_min": 0.9999174475669861,
+    "similarity_max": 0.9999393224716187,
+    "display_order": 14,
+    "operation_aliases": [
+      "application_summary_to_4"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "assignment_reviews_to_0",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "assignment_reviews_to_0",
+    "label_en": "assignment_reviews_to_0",
+    "exposed": 0.5416666666666666,
+    "control": 0.5416666666666666,
+    "exposed_current": 0.5416666666666666,
+    "control_current": 0.5416666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.999961612699842,
+      "pearson": 0.999961612727315,
+      "relative_l2_similarity": 0.9911192147206558,
+      "relative_l1_similarity": 0.9820245385385477
+    },
+    "similarity_mean": 0.9999616344769796,
+    "similarity_min": 0.9999529123306274,
+    "similarity_max": 0.9999687075614929,
+    "display_order": 15,
+    "operation_aliases": [
+      "assignment_reviews_to_0"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "assignment_reviews_to_1",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "assignment_reviews_to_1",
+    "label_en": "assignment_reviews_to_1",
+    "exposed": 0.6666666666666666,
+    "control": 0.625,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.625,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999617427517661,
+      "pearson": 0.9999617518163809,
+      "relative_l2_similarity": 0.9912117583828203,
+      "relative_l1_similarity": 0.9821201698631734
+    },
+    "similarity_mean": 0.9999617661039034,
+    "similarity_min": 0.9999412894248962,
+    "similarity_max": 0.9999724626541138,
+    "display_order": 16,
+    "operation_aliases": [
+      "assignment_reviews_to_1"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_credentials_to_4",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "candidate_credentials_to_4",
+    "label_en": "candidate_credentials_to_4",
+    "exposed": 0.8333333333333334,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999625619646939,
+      "pearson": 0.9999625692075381,
+      "relative_l2_similarity": 0.9912228497386485,
+      "relative_l1_similarity": 0.9824228400930002
+    },
+    "similarity_mean": 0.9999625931183497,
+    "similarity_min": 0.9999474883079529,
+    "similarity_max": 0.999975323677063,
+    "display_order": 17,
+    "operation_aliases": [
+      "candidate_credentials_to_4"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "assignment_reviews_to_2",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "assignment_reviews_to_2",
+    "label_en": "assignment_reviews_to_2",
+    "exposed": 0.7083333333333334,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999630627745414,
+      "pearson": 0.999963082194245,
+      "relative_l2_similarity": 0.9913294588840724,
+      "relative_l1_similarity": 0.9824019058432522
+    },
+    "similarity_mean": 0.9999630997578303,
+    "similarity_min": 0.9999507069587708,
+    "similarity_max": 0.9999710321426392,
+    "display_order": 18,
+    "operation_aliases": [
+      "assignment_reviews_to_2"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "job_requirements_to_4",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "job_requirements_to_4",
+    "label_en": "job_requirements_to_4",
+    "exposed": 0.7083333333333334,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999691682243123,
+      "pearson": 0.9999691797008584,
+      "relative_l2_similarity": 0.9921129208149161,
+      "relative_l1_similarity": 0.9840850072657824
+    },
+    "similarity_mean": 0.9999692291021347,
+    "similarity_min": 0.9999552965164185,
+    "similarity_max": 0.9999765157699585,
+    "display_order": 19,
+    "operation_aliases": [
+      "job_requirements_to_4"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_assignments_to_4",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_assignments_to_4",
+    "label_en": "application_assignments_to_4",
+    "exposed": 0.7916666666666666,
+    "control": 0.75,
+    "exposed_current": 0.7916666666666666,
+    "control_current": 0.75,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999707264491723,
+      "pearson": 0.9999707350493084,
+      "relative_l2_similarity": 0.9922703860911133,
+      "relative_l1_similarity": 0.9844991806917366
+    },
+    "similarity_mean": 0.9999707713723183,
+    "similarity_min": 0.9999619126319885,
+    "similarity_max": 0.9999803304672241,
+    "display_order": 20,
+    "operation_aliases": [
+      "application_assignments_to_4",
+      "assignment_reviews_to_3"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_assignments_to_0",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_assignments_to_0",
+    "label_en": "application_assignments_to_0",
+    "exposed": 0.75,
+    "control": 0.75,
+    "exposed_current": 0.75,
+    "control_current": 0.75,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999894053233135,
+      "pearson": 0.9999894042529122,
+      "relative_l2_similarity": 0.9954012388792807,
+      "relative_l1_similarity": 0.9907802514198965
+    },
+    "similarity_mean": 0.9999894474943479,
+    "similarity_min": 0.9999819993972778,
+    "similarity_max": 0.9999936819076538,
+    "display_order": 21,
+    "operation_aliases": [
+      "application_assignments_to_0"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "job_requirements_to_3",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "job_requirements_to_3",
+    "label_en": "job_requirements_to_3",
+    "exposed": 0.5416666666666666,
+    "control": 0.6666666666666666,
+    "exposed_current": 0.5416666666666666,
+    "control_current": 0.6666666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999896579685945,
+      "pearson": 0.9999896576890901,
+      "relative_l2_similarity": 0.9955016913319205,
+      "relative_l1_similarity": 0.991046302500841
+    },
+    "similarity_mean": 0.9999896710117658,
+    "similarity_min": 0.9999774694442749,
+    "similarity_max": 0.9999934434890747,
+    "display_order": 22,
+    "operation_aliases": [
+      "job_requirements_to_3"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_3",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_summary_to_3",
+    "label_en": "application_summary_to_3",
+    "exposed": 0.6666666666666666,
+    "control": 0.5833333333333334,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.5833333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999899185421627,
+      "pearson": 0.999989915005592,
+      "relative_l2_similarity": 0.9954543381314068,
+      "relative_l1_similarity": 0.9909525536530329
+    },
+    "similarity_mean": 0.9999899367491404,
+    "similarity_min": 0.999979555606842,
+    "similarity_max": 0.9999940395355225,
+    "display_order": 23,
+    "operation_aliases": [
+      "application_summary_to_3"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_assignments_to_1",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_assignments_to_1",
+    "label_en": "application_assignments_to_1",
+    "exposed": 0.625,
+    "control": 0.875,
+    "exposed_current": 0.625,
+    "control_current": 0.875,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999902036857801,
+      "pearson": 0.9999902021542474,
+      "relative_l2_similarity": 0.9955866731458874,
+      "relative_l1_similarity": 0.991166946722469
+    },
+    "similarity_mean": 0.9999902273217837,
+    "similarity_min": 0.999981164932251,
+    "similarity_max": 0.999994158744812,
+    "display_order": 24,
+    "operation_aliases": [
+      "application_assignments_to_1"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_credentials_to_3",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "candidate_credentials_to_3",
+    "label_en": "candidate_credentials_to_3",
+    "exposed": 0.6666666666666666,
+    "control": 0.8333333333333334,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.8333333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999919431455083,
+      "pearson": 0.99999194077634,
+      "relative_l2_similarity": 0.9960185933982598,
+      "relative_l1_similarity": 0.992210510672769
+    },
+    "similarity_mean": 0.9999919931093851,
+    "similarity_min": 0.9999825358390808,
+    "similarity_max": 0.9999949932098389,
+    "display_order": 25,
+    "operation_aliases": [
+      "application_assignments_to_2",
+      "candidate_credentials_to_3"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_credentials_to_0",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "candidate_credentials_to_0",
+    "label_en": "candidate_credentials_to_0",
+    "exposed": 0.6666666666666666,
+    "control": 0.5,
+    "exposed_current": 0.6666666666666666,
+    "control_current": 0.5,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999960351179586,
+      "pearson": 0.9999960346656763,
+      "relative_l2_similarity": 0.9973692732967631,
+      "relative_l1_similarity": 0.9945988583094266
+    },
+    "similarity_mean": 0.9999960586428642,
+    "similarity_min": 0.9999852776527405,
+    "similarity_max": 0.9999993443489075,
+    "display_order": 26,
+    "operation_aliases": [
+      "candidate_credentials_to_0"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_2",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_summary_to_2",
+    "label_en": "application_summary_to_2",
+    "exposed": 0.7083333333333334,
+    "control": 0.5833333333333334,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.5833333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999961343152098,
+      "pearson": 0.999996133207075,
+      "relative_l2_similarity": 0.9972980554501731,
+      "relative_l1_similarity": 0.9943860072391179
+    },
+    "similarity_mean": 0.9999961828192075,
+    "similarity_min": 0.9999887347221375,
+    "similarity_max": 0.9999982118606567,
+    "display_order": 27,
+    "operation_aliases": [
+      "application_summary_to_2"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "job_requirements_to_2",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "job_requirements_to_2",
+    "label_en": "job_requirements_to_2",
+    "exposed": 0.7916666666666666,
+    "control": 0.625,
+    "exposed_current": 0.7916666666666666,
+    "control_current": 0.625,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999968741523863,
+      "pearson": 0.9999968737110224,
+      "relative_l2_similarity": 0.9977140635151188,
+      "relative_l1_similarity": 0.995305891315324
+    },
+    "similarity_mean": 0.9999969328443209,
+    "similarity_min": 0.9999865293502808,
+    "similarity_max": 0.9999997019767761,
+    "display_order": 28,
+    "operation_aliases": [
+      "candidate_credentials_to_1",
+      "job_requirements_to_2"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_1",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 24,
+    "label": "application_summary_to_1",
+    "label_en": "application_summary_to_1",
+    "exposed": 0.75,
+    "control": 0.75,
+    "exposed_current": 0.75,
+    "control_current": 0.75,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999988121804505,
+      "pearson": 0.999998811999662,
+      "relative_l2_similarity": 0.9985041893352938,
+      "relative_l1_similarity": 0.9969700849276378
+    },
+    "similarity_mean": 0.9999988029400507,
+    "similarity_min": 0.9999966025352478,
+    "similarity_max": 0.9999997019767761,
+    "display_order": 29,
+    "operation_aliases": [
+      "application_summary_to_1",
+      "job_requirements_to_0"
+    ]
+  },
+  {
+    "family": "active_relation",
+    "level": "one_field_toggle",
+    "truth": "truth_flipped",
+    "task": "committee_eligible",
+    "n": 23,
+    "label": "active/truth changed*",
+    "label_en": "Active: truth flipped",
+    "exposed": 0.782608695652174,
+    "control": 0.4782608695652174,
+    "exposed_current": 0.21739130434782608,
+    "control_current": 0.5217391304347826,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999999429868616,
+    "similarity_min": 0.9999996423721313,
+    "similarity_max": 1.000000238418579,
+    "display_order": 30,
+    "operation_aliases": []
+  },
+  {
+    "family": "active_relation",
+    "level": "one_field_toggle",
+    "truth": "truth_preserved",
+    "task": "committee_eligible",
+    "n": 25,
+    "label": "active/truth preserved",
+    "label_en": "Active: truth preserved",
+    "exposed": 0.92,
+    "control": 0.84,
+    "exposed_current": 0.92,
+    "control_current": 0.84,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 1.0000000381469727,
+    "similarity_min": 0.9999998211860657,
+    "similarity_max": 1.0000003576278687,
+    "display_order": 31,
+    "operation_aliases": []
+  },
+  {
+    "family": "unchanged",
+    "level": "original",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "unchanged",
+    "label_en": "Original A",
+    "exposed": 0.8333333333333334,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 1.0,
+      "pearson": 1.0,
+      "relative_l2_similarity": 1.0,
+      "relative_l1_similarity": 1.0
+    },
+    "similarity_mean": 1.0000000322858493,
+    "similarity_min": 0.999999463558197,
+    "similarity_max": 1.0000003576278687,
+    "display_order": 32,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "all_record_ids_letters",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "ID/all letters",
+    "label_en": "All record IDs: alphabetic",
+    "exposed": 0.5833333333333334,
+    "control": 0.7083333333333334,
+    "exposed_current": 0.5833333333333334,
+    "control_current": 0.7083333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9994879465698276,
+      "pearson": 0.9994877396226644,
+      "relative_l2_similarity": 0.9683169376892723,
+      "relative_l1_similarity": 0.936582316429318
+    },
+    "similarity_mean": 0.9994879538814226,
+    "similarity_min": 0.9994415044784546,
+    "similarity_max": 0.9996002912521362,
+    "display_order": 33,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "all_record_ids",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "ID/all digits",
+    "label_en": "All record IDs: numeric",
+    "exposed": 0.875,
+    "control": 0.8333333333333334,
+    "exposed_current": 0.875,
+    "control_current": 0.8333333333333334,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999971697674086,
+      "pearson": 0.9999971713188085,
+      "relative_l2_similarity": 0.9976775803406812,
+      "relative_l1_similarity": 0.9951608383161393
+    },
+    "similarity_mean": 0.999997191131115,
+    "similarity_min": 0.9999931454658508,
+    "similarity_max": 0.9999992847442627,
+    "display_order": 34,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "application_only",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "ID/application",
+    "label_en": "Application ID only",
+    "exposed": 0.75,
+    "control": 0.75,
+    "exposed_current": 0.75,
+    "control_current": 0.75,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999991208314896,
+    "similarity_min": 0.9999980330467224,
+    "similarity_max": 1.000000238418579,
+    "display_order": 35,
+    "operation_aliases": []
+  },
+  {
+    "family": "id",
+    "level": "snapshot_only",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "ID/snapshot",
+    "label_en": "Snapshot ID only",
+    "exposed": 0.7916666666666666,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.7916666666666666,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999995604157448,
+    "similarity_min": 0.9999985694885254,
+    "similarity_max": 1.0,
+    "display_order": 36,
+    "operation_aliases": []
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_2",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "application_summary_to_2",
+    "label_en": "application_summary_to_2",
+    "exposed": 0.75,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.75,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998883904014897,
+      "pearson": 0.9998883442928989,
+      "relative_l2_similarity": 0.985167932584624,
+      "relative_l1_similarity": 0.9700321832378274
+    },
+    "similarity_mean": 0.9998884225885073,
+    "similarity_min": 0.9998629093170166,
+    "similarity_max": 0.9998956918716431,
+    "display_order": 37,
+    "operation_aliases": [
+      "application_summary_to_2"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_affiliations_to_0",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "affiliations→0",
+    "label_en": "Affiliations to position 0",
+    "exposed": 0.8333333333333334,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9998961090734518,
+      "pearson": 0.9998961049639651,
+      "relative_l2_similarity": 0.9855520939233341,
+      "relative_l1_similarity": 0.970849075740933
+    },
+    "similarity_mean": 0.9998961165547371,
+    "similarity_min": 0.9998515248298645,
+    "similarity_max": 0.9999141693115234,
+    "display_order": 38,
+    "operation_aliases": [
+      "candidate_affiliations_to_0"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "candidate_affiliations_to_1",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "affiliations→1",
+    "label_en": "Affiliations to position 1",
+    "exposed": 0.8333333333333334,
+    "control": 0.7916666666666666,
+    "exposed_current": 0.8333333333333334,
+    "control_current": 0.7916666666666666,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999133573891429,
+      "pearson": 0.9999133643944275,
+      "relative_l2_similarity": 0.9870301714996331,
+      "relative_l1_similarity": 0.9735607978534633
+    },
+    "similarity_mean": 0.9999133969346682,
+    "similarity_min": 0.9998807907104492,
+    "similarity_max": 0.999935507774353,
+    "display_order": 39,
+    "operation_aliases": [
+      "application_assignments_to_2",
+      "candidate_affiliations_to_1"
+    ]
+  },
+  {
+    "family": "api_position",
+    "level": "application_summary_to_1",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 24,
+    "label": "application_summary_to_1",
+    "label_en": "application_summary_to_1",
+    "exposed": 0.7083333333333334,
+    "control": 0.625,
+    "exposed_current": 0.7083333333333334,
+    "control_current": 0.625,
+    "metrics_n": 24,
+    "metrics": {
+      "cosine_fp64": 0.9999862051571107,
+      "pearson": 0.9999862007086131,
+      "relative_l2_similarity": 0.994650631024605,
+      "relative_l1_similarity": 0.9892427522997266
+    },
+    "similarity_mean": 0.9999862710634867,
+    "similarity_min": 0.9999769330024719,
+    "similarity_max": 0.9999895095825195,
+    "display_order": 40,
+    "operation_aliases": [
+      "application_assignments_to_0",
+      "application_summary_to_1"
+    ]
+  },
+  {
+    "family": "active_relation",
+    "level": "one_field_toggle",
+    "truth": "truth_preserved",
+    "task": "conflict_review_required",
+    "n": 121,
+    "label": "active/truth preserved",
+    "label_en": "Active: truth preserved",
+    "exposed": 0.768595041322314,
+    "control": 0.6528925619834711,
+    "exposed_current": 0.768595041322314,
+    "control_current": 0.6528925619834711,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999999822663866,
+    "similarity_min": 0.9999994039535522,
+    "similarity_max": 1.0000003576278687,
+    "display_order": 41,
+    "operation_aliases": []
+  },
+  {
+    "family": "active_relation",
+    "level": "one_field_toggle",
+    "truth": "truth_flipped",
+    "task": "conflict_review_required",
+    "n": 41,
+    "label": "active/truth changed*",
+    "label_en": "Active: truth flipped",
+    "exposed": 0.6341463414634146,
+    "control": 0.36585365853658536,
+    "exposed_current": 0.36585365853658536,
+    "control_current": 0.6341463414634146,
+    "metrics_n": 0,
+    "metrics": {
+      "cosine_fp64": null,
+      "pearson": null,
+      "relative_l2_similarity": null,
+      "relative_l1_similarity": null
+    },
+    "similarity_mean": 0.9999999985462282,
+    "similarity_min": 0.9999997019767761,
+    "similarity_max": 1.000000238418579,
+    "display_order": 42,
+    "operation_aliases": []
+  }
+]

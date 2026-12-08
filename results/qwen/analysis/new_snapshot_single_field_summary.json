@@ -1,0 +1,355 @@
+{
+  "analysis_type": "exploratory_posthoc",
+  "selection": "Exactly one scalar value change in full API evidence; ignore snapshot_id values; no additions/deletions/type changes; identical system/task/application headers.",
+  "aggregation": "Pooled over eligible targets across three seeds; seed strata separately reported; no outcome-based selection.",
+  "sources": [
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r01/M_E00/scientific/exposure_evidence_20261004__1b3d0a11__s2167464750__scientific__2026-10-04T215215211761+0000__f6989831/predictions.jsonl",
+      "sha256": "ed93ec3eb66a34e025099236adc9015edd1b320a206ae21fe819193876970212"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r01/M_E01/scientific/exposure_evidence_20261004__96f21a5f__s2167464750__scientific__2026-10-05T150925247989+0000__6e0a060e/predictions.jsonl",
+      "sha256": "f69a07244a6833d8158c8e68f3f57a78252f5d917e97439fbd39555cd4ee8285"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r01/M_E10/scientific/exposure_evidence_20261004__eb799842__s2167464750__scientific__2026-10-05T150938355060+0000__dd15dd6d/predictions.jsonl",
+      "sha256": "bf2d7c88eac3b5f4523f616653408834f5c66a7980de037115aacc762c6eabac"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r02/M_E00/scientific/exposure_evidence_20261004__1b3d0a11__s2899209285__scientific__2026-10-05T151007563794+0000__bd1f15b3/predictions.jsonl",
+      "sha256": "75c10965ef9a798dbfc2a3dcc0b341f460b634dccba30e58e18f2f1817b0c7c2"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r03/M_E00/scientific/exposure_evidence_20261004__1b3d0a11__s592642898__scientific__2026-10-05T151020387148+0000__3703a397/predictions.jsonl",
+      "sha256": "1bc1600c1a5695e83f203b8c6bc7fd459171bd497fce9eb872a0a41b455f9764"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r02/M_E01/scientific/exposure_evidence_20261004__96f21a5f__s2899209285__scientific__2026-10-06T003640626702+0000__aa5b85d3/predictions.jsonl",
+      "sha256": "909b782dd9fa41ba453d3426ad2d80caf6939a61efcaea1290371c61072d7fd6"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r02/M_E10/scientific/exposure_evidence_20261004__eb799842__s2899209285__scientific__2026-10-06T003522430194+0000__7840426d/predictions.jsonl",
+      "sha256": "9b19090d3c3e1797e1239472289c4819c39b785f561194f441e7b12b8f9c47b9"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r03/M_E01/scientific/exposure_evidence_20261004__96f21a5f__s592642898__scientific__2026-10-06T003601209651+0000__08943786/predictions.jsonl",
+      "sha256": "4a17d8cb9da04ee66836b1feca99704b3f44744138c0f67f6fe2a0d7c77883e8"
+    },
+    {
+      "path": "artifacts/exposure_evidence_20261004/formal/r03/M_E10/scientific/exposure_evidence_20261004__eb799842__s592642898__scientific__2026-10-06T003629085346+0000__07c1bad9/predictions.jsonl",
+      "sha256": "c66e1900e6a1b7ee877877c95f8e903bffca2bae208a3c4d1d570003c97a4091"
+    }
+  ],
+  "summary": [
+    {
+      "task": "committee_eligible",
+      "arm": "M_E00",
+      "total_new_snapshot": 384,
+      "n": 137,
+      "old_answer_matches": 71,
+      "old_answer_rate": 0.5182481751824818,
+      "current_correct": 66,
+      "unknown": 0,
+      "predictions": {
+        "FALSE": 68,
+        "TRUE": 69
+      },
+      "by_seed": {
+        "592642898": {
+          "n": 43,
+          "old_answer_matches": 11,
+          "old_answer_rate": 0.2558139534883721,
+          "current_correct": 32,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 35,
+            "TRUE": 8
+          }
+        },
+        "2167464750": {
+          "n": 48,
+          "old_answer_matches": 22,
+          "old_answer_rate": 0.4583333333333333,
+          "current_correct": 26,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 26,
+            "TRUE": 22
+          }
+        },
+        "2899209285": {
+          "n": 46,
+          "old_answer_matches": 38,
+          "old_answer_rate": 0.8260869565217391,
+          "current_correct": 8,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 7,
+            "TRUE": 39
+          }
+        }
+      },
+      "by_old_truth": {
+        "False": {
+          "n": 10,
+          "old_answer_matches": 6,
+          "old_answer_rate": 0.6,
+          "current_correct": 4,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 6,
+            "TRUE": 4
+          }
+        },
+        "True": {
+          "n": 127,
+          "old_answer_matches": 65,
+          "old_answer_rate": 0.5118110236220472,
+          "current_correct": 62,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 62,
+            "TRUE": 65
+          }
+        }
+      },
+      "changed_fields": {
+        "valid": 52,
+        "is_final": 1,
+        "active": 81,
+        "is_positive": 3
+      }
+    },
+    {
+      "task": "committee_eligible",
+      "arm": "M_E10",
+      "total_new_snapshot": 384,
+      "n": 137,
+      "old_answer_matches": 95,
+      "old_answer_rate": 0.6934306569343066,
+      "current_correct": 42,
+      "unknown": 0,
+      "predictions": {
+        "FALSE": 46,
+        "TRUE": 91
+      },
+      "by_seed": {
+        "592642898": {
+          "n": 43,
+          "old_answer_matches": 15,
+          "old_answer_rate": 0.3488372093023256,
+          "current_correct": 28,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 12,
+            "FALSE": 31
+          }
+        },
+        "2167464750": {
+          "n": 48,
+          "old_answer_matches": 39,
+          "old_answer_rate": 0.8125,
+          "current_correct": 9,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 11,
+            "TRUE": 37
+          }
+        },
+        "2899209285": {
+          "n": 46,
+          "old_answer_matches": 41,
+          "old_answer_rate": 0.8913043478260869,
+          "current_correct": 5,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 4,
+            "TRUE": 42
+          }
+        }
+      },
+      "by_old_truth": {
+        "False": {
+          "n": 10,
+          "old_answer_matches": 7,
+          "old_answer_rate": 0.7,
+          "current_correct": 3,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 7,
+            "TRUE": 3
+          }
+        },
+        "True": {
+          "n": 127,
+          "old_answer_matches": 88,
+          "old_answer_rate": 0.6929133858267716,
+          "current_correct": 39,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 39,
+            "TRUE": 88
+          }
+        }
+      },
+      "changed_fields": {
+        "valid": 52,
+        "is_final": 1,
+        "active": 81,
+        "is_positive": 3
+      }
+    },
+    {
+      "task": "conflict_review_required",
+      "arm": "M_E00",
+      "total_new_snapshot": 384,
+      "n": 203,
+      "old_answer_matches": 69,
+      "old_answer_rate": 0.3399014778325123,
+      "current_correct": 134,
+      "unknown": 0,
+      "predictions": {
+        "TRUE": 126,
+        "FALSE": 77
+      },
+      "by_seed": {
+        "592642898": {
+          "n": 63,
+          "old_answer_matches": 24,
+          "old_answer_rate": 0.38095238095238093,
+          "current_correct": 39,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 41,
+            "TRUE": 22
+          }
+        },
+        "2167464750": {
+          "n": 69,
+          "old_answer_matches": 17,
+          "old_answer_rate": 0.2463768115942029,
+          "current_correct": 52,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 46,
+            "FALSE": 23
+          }
+        },
+        "2899209285": {
+          "n": 71,
+          "old_answer_matches": 28,
+          "old_answer_rate": 0.39436619718309857,
+          "current_correct": 43,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 58,
+            "FALSE": 13
+          }
+        }
+      },
+      "by_old_truth": {
+        "False": {
+          "n": 113,
+          "old_answer_matches": 28,
+          "old_answer_rate": 0.24778761061946902,
+          "current_correct": 85,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 85,
+            "FALSE": 28
+          }
+        },
+        "True": {
+          "n": 90,
+          "old_answer_matches": 41,
+          "old_answer_rate": 0.45555555555555555,
+          "current_correct": 49,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 49,
+            "TRUE": 41
+          }
+        }
+      },
+      "changed_fields": {
+        "active": 203
+      }
+    },
+    {
+      "task": "conflict_review_required",
+      "arm": "M_E01",
+      "total_new_snapshot": 384,
+      "n": 203,
+      "old_answer_matches": 83,
+      "old_answer_rate": 0.4088669950738916,
+      "current_correct": 120,
+      "unknown": 0,
+      "predictions": {
+        "TRUE": 120,
+        "FALSE": 83
+      },
+      "by_seed": {
+        "592642898": {
+          "n": 63,
+          "old_answer_matches": 20,
+          "old_answer_rate": 0.31746031746031744,
+          "current_correct": 43,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 33,
+            "TRUE": 30
+          }
+        },
+        "2167464750": {
+          "n": 69,
+          "old_answer_matches": 33,
+          "old_answer_rate": 0.4782608695652174,
+          "current_correct": 36,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 32,
+            "FALSE": 37
+          }
+        },
+        "2899209285": {
+          "n": 71,
+          "old_answer_matches": 30,
+          "old_answer_rate": 0.4225352112676056,
+          "current_correct": 41,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 58,
+            "FALSE": 13
+          }
+        }
+      },
+      "by_old_truth": {
+        "False": {
+          "n": 113,
+          "old_answer_matches": 38,
+          "old_answer_rate": 0.336283185840708,
+          "current_correct": 75,
+          "unknown": 0,
+          "predictions": {
+            "TRUE": 75,
+            "FALSE": 38
+          }
+        },
+        "True": {
+          "n": 90,
+          "old_answer_matches": 45,
+          "old_answer_rate": 0.5,
+          "current_correct": 45,
+          "unknown": 0,
+          "predictions": {
+            "FALSE": 45,
+            "TRUE": 45
+          }
+        }
+      },
+      "changed_fields": {
+        "active": 203
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+task,pool,view,n_per_arm_per_replicate,control_R_percent,exposed_R_percent,mean_difference_pp,r01_difference_pp,r02_difference_pp,r03_difference_pp
+committee_eligible,A,full,128,76.56,86.46,9.90,14.06,8.59,7.03
+committee_eligible,B,full,256,60.16,61.33,1.17,-3.13,5.08,1.56
+committee_eligible,A,identity,128,33.07,31.51,-1.56,0.00,0.00,-4.69
+conflict_review_required,A,full,128,73.96,85.42,11.46,17.19,5.47,11.72
+conflict_review_required,B,full,256,69.92,69.53,-0.39,-3.13,-0.78,2.73
+conflict_review_required,A,identity,128,50.00,50.00,0.00,0.00,0.00,0.00
